@@ -9,7 +9,7 @@ Table describing signatures and digests used in RPM:
 |       RSA      |   4.0  | OpenPGP/RSA    |    S     |   H     |
 |       DSA      |   4.0  | OpenPGP/DSA    |    S     |   H     |
 |      SHA256    |  4.14  | SHA256         |    S     |   H     |
-|  PAYLOADDIGEST |  4.14  | SHA256 (*)     |    M     |   P     |
+|  PAYLOADDIGEST |  4.14  | SHA256 (*)     |    H     |   P     |
 
 * S = Signature header
 * H = Main header
