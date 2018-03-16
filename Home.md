@@ -1,0 +1,1 @@
+The rpm-web wiki is mainly a drafting board for documentation-in-progress for developers. Don't expect to find well-structured, polished documentation here, when documents start reaching that stage they will be moved to the official web-pages at http://rpm.org.
