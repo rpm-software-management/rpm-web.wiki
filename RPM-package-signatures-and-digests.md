@@ -13,6 +13,6 @@ Table describing signatures and digests used in RPM:
 
 * S = Signature header
 * H = Main header
-* P = Payload
+* P = Payload (compressed)
 * F = Files (TODO)
 * (*) = Configurable
