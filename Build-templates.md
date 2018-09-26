@@ -1,5 +1,6 @@
 Rough ideas for templating common build types
 
+```
 Name:           foo
 Version:        1.2
 Release:        1%{?dist}
@@ -18,27 +19,27 @@ BuildRequires:  bar-devel
 %license COPYING
 %{_bindir}/%{name}
 %{_libdir}/libfoo*.so.*
-
----- cut here---
+```
 
 Simplified example of course, -devel is not there etc.
 What happens behind the scenes is that "BuildType: autotools" populates
 the following:
 
----
+```
 %prep
 %autosetup
 
 %build
 %autotools_setup
 %autotools_build
+
 %install
 %autotools_install
----
+```
 
 ...which in turn internally expands to what we see in specs today:
 
----
+```
 %prep
 %autosetup
 
@@ -48,7 +49,7 @@ the following:
 
 %install
 %make_install
----
+```
 
 ...which is all just tedious boilerplate present in every damn spec.
 One obvious problem here is how to tweak the necessary sections, like
